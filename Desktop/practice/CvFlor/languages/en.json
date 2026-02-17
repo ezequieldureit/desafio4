@@ -1,0 +1,88 @@
+{
+  "menu": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "experience": "Experience",
+    "services": "Services",
+    "contact": "Contact"
+  },
+  "profile": {
+    "download": "Download CV",
+    "contact-me": "Contact me"
+  },
+  "about": {
+    "title": "About Me",
+    "description":"Hello, my name is Florencia! I have experience in Administration, specializing in process management, customer service, and data analysis.\n\nMy skills include coordinating between departments and optimizing administrative tasks, always focused on achieving results and working as a team to meet company goals.\n\nAs an administrative assistant, I handle technological tools like CRM and advanced Excel to organize tasks and manage information efficiently. I am proactive and adaptable, with a proven ability to improve operational efficiency and foster a collaborative work environment. I am committed to excellence, innovation, and continuous growth in the administrative field.",
+    "name": "Name:",
+    "degree": "Degree:",
+    "degree-description": "English Translator in process",
+    "phone": "Phone:",
+    "address": "Address:",
+    "birthday": "Birthday:",
+    "birthday-description": "November 4, 1997",
+    "experience": "Experience:",
+    "experience-description": "6 years",
+    "freelance-description": "Available"
+  },
+  "counter": {
+    "years": "Years of",
+    "experience": "Experience",
+    "happy": "Clients",
+    "clients": "Happy",
+    "complete": "Projects",
+    "projects": "Complete"
+  },
+  "skills": {
+    "title": "Skills",
+    "html": "HTML",
+    "css": "CSS",
+    "javascript": "JavaScript",
+    "react": "React JS",
+    "wordpress": "WordPress",
+    "networks": "Computer Networks"
+  },
+  "position-1": {
+    "title": "Sales and Administration Assistant",
+    "company": "A+V Group",
+    "dates": "2024 - to date",
+    "description": "With a strong background in both administrative and sales roles, I specialize in providing comprehensive support to optimize operational efficiency and boost sales. My ability to manage orders, assist customers, and collaborate closely with the sales team is crucial for achieving the company's commercial objectives. In my role, I excel in maintaining effective communication with customers and suppliers, ensuring a positive experience in every interaction. My proactive approach, combined with my ability to work as part of a team, allows me to contribute significantly to the company's success. I am constantly seeking opportunities to learn and grow professionally, with the aim of adding value and achieving ambitious goals in the field of administration and sales."
+  },
+  "position-2": {
+    "title": "Director of Administration and Sales Team",
+    "company": "Company/Chain WANAMA,WANAMA KIDS y ANAVANA",
+    "dates": "2022 - 2024",
+    "description": "Distinguished by my capacity to develop and implement efficient administrative processes, ensuring the achievement of financial and operational goals. With demonstrated skills in process optimization and continuous improvement, I am results-oriented with a focus on operational excellence and maximizing profitability."
+  },
+
+  "web-design": {
+    "title": "Microsoft Office Suite",
+    "description": "I use this suite of applications for a variety of administrative tasks. Word helps me create and edit documents; Excel is essential for managing data and creating spreadsheets; PowerPoint allows me to prepare presentations; and Outlook helps me manage my email, calendar, and contacts efficiently. These tools are integral to my daily workflow, ensuring that I can perform my tasks accurately and professionally."
+  },
+  "app-development": {
+    "title": "CRM",
+    "description": "I use CRM software to manage interactions and relationships with customers and potential clients. This tool helps me keep track of customer information, communication history, and sales opportunities. It allows me to organize and automate tasks such as follow-ups, scheduling meetings, and sending emails. By using a CRM, I can efficiently manage customer data, improve customer service, and enhance the sales process, ultimately leading to better customer satisfaction and increased sales."
+  },
+  "seo": {
+    "title": "Google Workspace",
+    "description": "I use Google Workspace for online collaboration and productivity. Google Docs allows me to create and edit documents with others in real-time; Google Sheets is used for managing data and creating spreadsheets collaboratively; Google Slides helps me design and share presentations; and Gmail is my go-to for managing emails with seamless integration to other Google services. These tools enable efficient communication and collaboration within the team."
+  },
+  "networking": {
+    "title": "Asana",
+    "description": "I use Asana to manage projects and tasks within the team. This tool allows me to create projects, assign tasks, set deadlines, and track progress. I can organize work into lists or boards, add subtasks, and attach files for better clarity and collaboration. Asana helps me ensure that everyone is on the same page, deadlines are met, and projects are completed efficiently. By using Asana, I can streamline workflow."
+  },
+  "portfolio": {
+    "all": "All",
+    "development": "Development"
+  },
+  "contact": {
+    "title": "Contact Me",
+    "description": "If you're interested in my services, feel free to reach out! I look forward to receiving your message and will respond as soon as possible.",
+    "name": "Your Name",
+    "email": "Your Email",
+    "subject": "Subject",
+    "message": "Message",
+    "submit": "Send Message",
+    "response": "Thanks for contacting me. I will contact you shortly.."
+  }
+}

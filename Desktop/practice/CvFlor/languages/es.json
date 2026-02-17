@@ -1,0 +1,90 @@
+{
+  "menu": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "skills": "Habilidades",
+    "experience": "Experiencia",
+    "services": "Habilidades técnicas",
+    "contact": "Contacto"
+  },
+  "profile": {
+    "title": "Asistente Administrativa",
+    "download": "Descargar CV",
+    "contact-me": "Contactarme"
+  },
+  "about": {
+    "title": "Sobre mí",
+    "description": "¡Hola, mi nombre es Florencia! Tengo experiencia en Administración, me destaco en la gestión de procesos, atención al cliente y análisis de datos.\n\nMis habilidades incluyen la coordinación entre áreas y la optimización de tareas administrativas, siempre enfocada en lograr resultados y trabajar en equipo para alcanzar los objetivos de la empresa.\n\nComo asistente administrativa, manejo herramientas tecnológicas como CRM y Excel avanzado para organizar tareas y gestionar la información de manera eficiente. Soy proactiva y adaptable, con una capacidad comprobada para mejorar la eficiencia operativa y fomentar un ambiente de trabajo colaborativo. Estoy comprometida con la excelencia, la innovación y el crecimiento continuo en el ámbito administrativo.",
+    "name": "Nombre:",
+    "degree": "Grado:",
+    "degree-description": "Traductorado en Inglés en curso",
+    "phone": "Teléfono:",
+    "address": "Dirección:",
+    "birthday": "Fecha de nacimiento:",
+    "birthday-description": "4 de Noviembre de 1997",
+    "experience": "Experiencia:",
+    "experience-description": "6 años",
+    "freelance-description": "Disponible"
+  },
+  "counter": {
+    "years": "Años de",
+    "experience": "Experiencia",
+    "happy": "Felices",
+    "clients": "Clientes",
+    "complete": "Completados",
+    "projects": "Proyectos"
+  },
+  "skills": {
+    "title": "Habilidades",
+    "html": "HTML",
+    "css": "CSS",
+    "javascript": "JavaScript",
+    "react": "React JS",
+    "wordpress": "WordPress",
+    "networks": "Redes Informáticas"
+  },
+  "position-1": {
+    "title": "Asistente de Administración y Ventas",
+    "company": "A+V Group",
+    "dates": "2024 -actualidad",
+    "description": "Con una sólida experiencia en roles administrativos y de ventas, me especializo en brindar un soporte integral para optimizar la eficiencia operativa y aumentar las ventas. Mi capacidad para gestionar pedidos, asistir a clientes y colaborar estrechamente con el equipo de ventas es crucial para alcanzar los objetivos comerciales de la empresa. En mi rol, sobresalgo en mantener una comunicación efectiva con clientes y proveedores, asegurando una experiencia positiva en cada interacción. Mi enfoque proactivo, combinado con mi habilidad para trabajar en equipo, me permite contribuir significativamente al éxito de la empresa. Estoy constantemente buscando oportunidades para aprender y crecer profesionalmente, con el objetivo de agregar valor y alcanzar metas ambiciosas en el campo de la administración y las ventas."
+  },
+  "position-2": {
+    "title": "Directora de equipo de Administración y Ventas",
+    "company": "Compañia franquicia WANAMA, WANAMA KIDS y ANAVANA",
+    "dates": "2022 - 2024",
+    "description": "Destacada por mi capacidad para desarrollar e implementar procesos administrativos eficientes, garantizando el logro de objetivos financieros y operativos. Con habilidades demostradas en optimización de procesos y mejora continua, mi enfoque está orientado a resultados, con énfasis en la excelencia operativa y la maximización de la rentabilidad."
+  },
+  "web-design": {
+    "title": "Suite Microsoft Office",
+    "description": "Utilizo esta suite de aplicaciones para una variedad de tareas administrativas. Word me ayuda a crear y editar documentos; Excel es esencial para gestionar datos y crear hojas de cálculo; PowerPoint me permite preparar presentaciones; y Outlook me ayuda a gestionar mi correo electrónico, calendario y contactos de manera eficiente. Estas herramientas son fundamentales para mi flujo de trabajo diario, garantizando que pueda realizar mis tareas de manera precisa y profesional."
+  },
+  "app-development": {
+    "title": "CRM",
+    "description": "Utilizo software CRM para gestionar las interacciones y relaciones con clientes y clientes potenciales. Esta herramienta me ayuda a mantener un seguimiento de la información del cliente, historial de comunicaciones y oportunidades de ventas. Me permite organizar y automatizar tareas como seguimientos, programación de reuniones y envío de correos electrónicos. Al usar un CRM, puedo gestionar eficientemente los datos de los clientes, mejorar el servicio al cliente y optimizar el proceso de ventas, lo que conduce a una mejor satisfacción del cliente y un aumento en las ventas."
+  },
+  "seo": {
+    "title": "Google Workspace",
+    "description": "Utilizo Google Workspace para colaboración en línea y productividad. Google Docs me permite crear y editar documentos con otros en tiempo real; Google Sheets se utiliza para gestionar datos y crear hojas de cálculo de manera colaborativa; Google Slides me ayuda a diseñar y compartir presentaciones; y Gmail es mi herramienta principal para gestionar correos electrónicos con una integración perfecta con otros servicios de Google en la nube. Estas herramientas facilitan una comunicación y colaboración eficientes dentro del equipo de trabajo en la organización."
+  },
+  "networking": {
+    "title": "Asana",
+    "description": "Utilizo Asana para gestionar proyectos y tareas dentro del equipo. Esta herramienta me permite crear proyectos, asignar tareas, establecer plazos y hacer seguimiento del progreso. Puedo organizar el trabajo en listas o tableros, añadir subtareas y adjuntar archivos para una mayor claridad y colaboración. Asana me ayuda a garantizar que todos estemos en la misma página, se cumplan los plazos y los proyectos se completen de manera eficiente. Al utilizar Asana, puedo optimizar el flujo de trabajo."
+  },
+
+  "portfolio": {
+    "all": "Todo",
+    "development": "Desarrollo"
+  },
+
+  "contact": {
+    "title": "Contáctame",
+    "description": "Si estás interesado en mis servicios, no dudes en contactarme. ¡Espero con ansias recibir tu mensaje y responderte lo más pronto posible!",
+    "name": "Tu Nombre",
+    "email": "Tu Email",
+    "subject": "Asunto",
+    "message": "Mensaje",
+    "submit": "Enviar mensaje",
+    "response": "Gracias por contactarme. Me pondre en contacto contigo pronto."
+  }
+}
